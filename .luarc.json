@@ -4,6 +4,15 @@
     "indent_size": "4",
     "quote_style": "Double",
     "continuation_indent_size": "4"
-  }
+  },
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime.version": "LuaJIT",
+  "workspace.library": [
+    "tools/noitakit/skills/noita-modding/assets"
+  ],
+  "workspace.ignoreDir": [
+    "tools",
+    "noita",
+    "tmp"
+  ]
 }
-
